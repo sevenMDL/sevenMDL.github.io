@@ -1,0 +1,65 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Kushland Net (Live)",
+      "shortDescription": "News & radio platform – live at kushlandnet.com",
+      "description": "Full-featured news portal with live radio demo, podcast episodes, Google auth, editor dashboard, and RTL support. Deployed on Vercel with Supabase backend.",
+      "technologies": [
+        "React",
+        "Supabase",
+        "Tailwind CSS",
+        "React Router",
+        "PostgreSQL"
+      ],
+      "image": "/images/projects/KLN.jpg",
+      "placeholder": "/placeholder.svg",
+      "github": "",
+      "live": "https://kushlandnet.com",
+      "featured": true,
+      "category": "Live Project",
+      "status": "Live"
+    },
+    {
+      "id": 7,
+      "title": "NAS Radio (Android App)",
+      "shortDescription": "Android radio streaming app",
+      "description": "Native Android app for radio streaming, background audio, and Google sign-in.",
+      "technologies": [
+        "Android (Java)",
+        "WebView",
+        "MediaPlayer"
+      ],
+      "image": "/images/projects/NAS.jpeg",
+      "placeholder": "/placeholder.svg",
+      "github": "",
+      "live": "https://apkpure.com/p/com.kushland.radio",
+      "featured": true,
+      "category": "Mobile App",
+      "status": "APK"
+    },
+    {
+      "id": 5,
+      "title": "QuickBill Desk",
+      "shortDescription": "Invoice & billing management system with Node.js backend and React frontend",
+      "description": "Full-stack invoice management system for small businesses/freelancers. Backend built with Node.js/Express, MongoDB (in-memory for dev/testing), Mongoose ODM, Joi validation, and secure headers. Frontend built with React. Features include invoice CRUD, client linking, auto-generated invoice numbers, search/filter by status or client name, and REST API with structured JSON responses. Uses mongodb-memory-server for zero-config local development. Ready for production with persistent MongoDB.",
+      "technologies": [
+        "Node.js",
+        "Express",
+        "React",
+        "MongoDB",
+        "Mongoose",
+        "Joi",
+        "Tailwind CSS",
+        "REST API"
+      ],
+      "image": "/images/projects/QuickBillLogo.jpg",
+      "placeholder": "/placeholder.svg",
+      "github": "https://github.com/sevenmdl/quickbill-desk",
+      "live": "#",
+      "featured": true,
+      "category": "Full Stack",
+      "status": "Demo"
+    }
+  ]
+}

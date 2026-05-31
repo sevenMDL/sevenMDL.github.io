@@ -1,0 +1,120 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Kushland Net (Live)",
+      "shortDescription": "News & radio platform – live at kushlandnet.com",
+      "description": "Full-featured news portal with live radio demo, podcast episodes, Google auth, editor dashboard, and RTL support. Deployed on Vercel with Supabase backend.",
+      "technologies": [
+        "React",
+        "Supabase",
+        "Tailwind CSS",
+        "React Router",
+        "PostgreSQL"
+      ],
+      "image": "/images/projects/KLN.jpg",
+      "placeholder": "/placeholder.svg",
+      "github": "",
+      "live": "https://kushlandnet.com",
+      "featured": true,
+      "category": "Live Project",
+      "status": "Live"
+    },
+    {
+      "id": 2,
+      "title": "Sudan National Library (Live)",
+      "shortDescription": "Official library portal – national-library-sd.com",
+      "description": "Institutional website for Sudan's National Library. Includes vision, services (ISBN/ISSN), dynamic content management, and editor roles.",
+      "technologies": [
+        "React",
+        "Supabase",
+        "Tailwind CSS",
+        "React Router"
+      ],
+      "image": "/images/projects/library.jpeg",
+      "placeholder": "/placeholder.svg",
+      "github": "",
+      "live": "https://national-library-sd.com",
+      "featured": true,
+      "category": "Live Project",
+      "status": "Live"
+    },
+    {
+      "id": 4,
+      "title": "Marketplace V1.10 (Demo)",
+      "shortDescription": "Modern marketplace with product listings",
+      "description": "Demo project – product listing, order management, seller dashboard.",
+      "technologies": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Tailwind CSS"
+      ],
+      "image": "/images/projects/market.ico",
+      "placeholder": "/placeholder.svg",
+      "github": "https://github.com/babaaslex/marketplace-v1-10",
+      "live": "#",
+      "featured": true,
+      "category": "Demo",
+      "status": "Demo"
+    },
+    {
+      "id": 5,
+      "title": "QuickBill Desk (Demo)",
+      "shortDescription": "Offline invoicing desktop app",
+      "description": "Demo project – Electron-based billing app with SQLite.",
+      "technologies": [
+        "Electron",
+        "React",
+        "SQLite",
+        "Tailwind CSS"
+      ],
+      "image": "/placeholder.svg",
+      "placeholder": "/placeholder.svg",
+      "github": "https://github.com/babaaslex/quickbill-desk",
+      "live": "#",
+      "featured": true,
+      "category": "Demo",
+      "status": "Demo"
+    },
+    {
+      "id": 6,
+      "title": "Secure File Server (Demo)",
+      "shortDescription": "Production-tested Node.js file server",
+      "description": "Demo project – secure file server with authentication, logging, and Docker support.",
+      "technologies": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "JWT",
+        "Docker"
+      ],
+      "image": "/placeholder.svg",
+      "placeholder": "/placeholder.svg",
+      "github": "https://github.com/babaaslex/secure-file-server",
+      "live": "#",
+      "featured": true,
+      "category": "Demo",
+      "status": "Demo"
+    },
+    {
+      "id": 7,
+      "title": "NAS Radio (Android App)",
+      "shortDescription": "Android radio streaming app",
+      "description": "Native Android app for radio streaming, background audio, and Google sign-in.",
+      "technologies": [
+        "Android (Java)",
+        "WebView",
+        "MediaPlayer"
+      ],
+      "image": "/images/projects/NAS.jpeg",
+      "placeholder": "/placeholder.svg",
+      "github": "",
+      "live": "https://apkpure.com/p/com.kushland.radio",
+      "featured": true,
+      "category": "Mobile App",
+      "status": "APK"
+    }
+  ]
+}

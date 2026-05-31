@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Omer Saif",
+    "title": "Full Stack Developer",
+    "description": "I build modern web applications and Android apps – from news portals to cultural platforms. Focused on clean code, user experience, and real-world impact.",
+    "cta": "View My Work"
+  },
+  "about": {
+    "title": "About Me",
+    "sections": [
+      "I'm a full-stack developer who enjoys turning ideas into functional, secure, and well-designed software. I work using modern tools like VS Code, Git, and Vite.",
+      "My journey includes building complete web platforms with React, Supabase, and Tailwind CSS. Two of my main live projects are Kushland Net – a news & radio website – and the official Sudan National Library portal.",
+      "I also develop Android apps that extend web experiences to mobile, featuring background audio, Google Sign-In, and native performance.",
+      "Every project, whether a client request or a personal demo, teaches me something new – from authentication flows to responsive layouts and backend optimization.",
+      "When I'm not coding, I explore new technologies, refine my tooling, and work on making digital services more accessible. I believe every challenge is an opportunity to learn and build something meaningful."
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "description": "Have a project in mind? Whether it's a web app, mobile app, or something else – let's talk.",
+    "availability": "Available for freelance work",
+    "email": "omersaif090@gmail.com",
+    "phone": "+249124964504",
+    "github": "https://github.com/sevenmdl"
+  }
+}
